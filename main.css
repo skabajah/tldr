@@ -1000,6 +1000,7 @@ body { color: var(--dark); }
     padding: 20px;
     background: var(--gray-light);
     border-radius: 8px;
+    border: 1px solid var(--gray);
 }
 
 .model-card h4 {
