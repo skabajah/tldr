@@ -1124,7 +1124,7 @@ iframe {
     .lang-output .output-text { color: var(--gray-light); }
     .lang-btn { color: #999; border-color: #444; }
     .lang-btn.active { border-color: var(--yellow); background: #3a3a2a; color: var(--gray-light); }
-    .tone-card { background: #2a2a2a; border-color: #444; }
+    .tone-card, .model-card{ background: #2a2a2a; border-color: #444; }
     .tone-card h3 { color: var(--gray-light); }
     .tone-card p { color: #999; }
     .tone-card.active { background: #3a3a2a; border-color: var(--yellow); }
