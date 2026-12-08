@@ -3,7 +3,7 @@
 <style>
     .a { fill: #f1f1f1; }
     .b { fill: #1f1f1f; }
-
+    <!-- dark -->
     @media (prefers-color-scheme: dark) {
         .a { fill: #f3d175; }
         .b { fill: #f1f1f1; }
