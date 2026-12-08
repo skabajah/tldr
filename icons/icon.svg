@@ -4,7 +4,6 @@
         .a{fill:#f3d175}
         .b{fill:#1f1f1f}
 
-        <!-- dark -->
         @media (prefers-color-scheme: dark) {
             .b { fill: #f1f1f1; }
          }
