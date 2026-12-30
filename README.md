@@ -103,7 +103,7 @@ Full details: https://tl-dr.store/privacy.html
 
 ## License
 
-Copyright (c) 2026 Shadi Kabajah. All rights reserved.
+Copyright (c) 2026 S. Kabajah. All rights reserved.
 
 This is proprietary software. You may not copy, modify, distribute, or reverse-engineer this software without explicit permission.
 
@@ -111,7 +111,7 @@ This is proprietary software. You may not copy, modify, distribute, or reverse-e
 
 ## Author
 
-**Shadi Kabajah**
+**S. Kabajah**
 - Website: https://skabajah.github.io/
 - LinkedIn: https://linkedin.com/in/skabajah
 
