@@ -17,7 +17,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Abel&family=Candal&display=swap');
  
 :root {
-    /*color-scheme: light dark;*/
+    color-scheme: light dark;
 
     --yellow: #f3d175;
     --yellow-light: #f5ebd0;

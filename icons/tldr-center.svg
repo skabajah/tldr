@@ -1,6 +1,7 @@
 <svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960" width="960" height="960">
 <!-- Shadi Kabajah | tl;dr | https://tl-dr.store | too long ; didn't read -->
 <style>
+    :root {color-scheme: light dark;}
     .circle { fill: #f1f1f1; }
     .comma { fill: #1f1f1f; }
     @media (prefers-color-scheme: dark) {
