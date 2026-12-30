@@ -1161,3 +1161,9 @@ iframe {
 
 }
 
+/*safari dark mode image support */
+@supports (background: -webkit-named-image(i)) {
+    img {
+        filter: brightness(100);
+    }
+}
